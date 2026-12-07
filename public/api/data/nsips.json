@@ -3,7 +3,7 @@
   "id": "nsips",
   "pillar": "state",
   "topic": "construction",
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "sources": [
     {
       "id": "pins-register",
@@ -32,14 +32,14 @@
       "waste": 3
     },
     "byStage": {
-      "Pre-application": 72,
+      "Acceptance": 2,
       "Recommendation": 5,
+      "Pre-application": 71,
       "Post-decision": 187,
       "Withdrawn": 10,
       "Decision": 7,
       "Pre-examination": 4,
-      "Examination": 6,
-      "Acceptance": 1
+      "Examination": 6
     },
     "byDeliveryStatus": {
       "Operational": 12,
@@ -74,16 +74,16 @@
           "location": "Land at Trelavour Downs, St Dennis, Cornwall",
           "lat": 50.37775276084382,
           "lon": -4.871727231367342,
-          "stage": "Pre-application",
+          "stage": "Acceptance",
           "description": "The repurposing of former china clay pits and the use of adjacent land for the extraction, processing and refining of lithium and for associated waste storage.",
-          "dateOfApplication": null,
+          "dateOfApplication": "2026-12-01",
           "dateApplicationAccepted": null,
           "dateExaminationStarted": null,
           "dateExaminationClosed": null,
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": null,
+          "yearsInSystem": 0,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/BC0310001"
         },
         {
@@ -4083,7 +4083,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 1,
+          "yearsInSystem": 1.1,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110013",
           "delivery": {
             "status": "Planning Application Submitted",
@@ -4121,7 +4121,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0.7,
+          "yearsInSystem": 0.8,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110014",
           "delivery": {
             "status": "Planning Application Submitted",
@@ -5071,7 +5071,7 @@
           "dateOfRecommendation": "2021-06-08",
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 7,
+          "yearsInSystem": 7.1,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020022"
         },
         {
@@ -7762,7 +7762,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0,
+          "yearsInSystem": 0.1,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010005"
         },
         {
