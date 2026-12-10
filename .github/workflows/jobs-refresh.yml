@@ -1,0 +1,49 @@
+name: Public appointments refresh
+
+# Refreshes the /jobs tab once a day. The fetcher reads the previous
+# public/data/jobs/public-appointments.json to carry forward closed NHS
+# roles (NHS England deletes adverts once they close), so the file must be
+# refreshed in place and committed every run.
+#
+# Pushes made with GITHUB_TOKEN do not trigger other workflows, so deploy.yml
+# listens for this workflow's completion via workflow_run.
+
+on:
+  schedule:
+    - cron: "30 6 * * *"   # daily 06:30 UTC
+  workflow_dispatch:
+
+concurrency:
+  group: jobs-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch public appointments
+        run: node scripts/public-appointments/fetch.js
+
+      - name: Sanity check
+        run: node -e 'const d=require("./public/data/jobs/public-appointments.json"); const n=d.roles.filter(r=>r.status==="open").length; console.log(n+" open roles"); if(n===0){console.error("No open roles; refusing to commit."); process.exit(1);}'
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- public/data/jobs; then
+            echo "No changes; nothing to commit"
+            exit 0
+          fi
+          git config user.name  "dashboard-bot"
+          git config user.email "dashboard-bot@stateofbritain.uk"
+          git add public/data/jobs
+          git commit -m "Auto: public appointments refresh ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push

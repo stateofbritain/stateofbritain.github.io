@@ -12,7 +12,7 @@ import { fileURLToPath } from "url";
 
 const args = process.argv.slice(2);
 const argVal = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
-const IN = argVal("--in", "data/experiments/public-appointments.json");
+const IN = argVal("--in", "public/data/jobs/public-appointments.json");
 const OUT = argVal("--out", "data/experiments/public-appointments-board.html");
 
 const here = dirname(fileURLToPath(import.meta.url));

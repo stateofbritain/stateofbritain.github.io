@@ -12,8 +12,7 @@ import AskPanel from "./components/AskPanel";
 import Dashboard from "./pillars/Dashboard";
 import Landing from "./pillars/Landing";
 import DataPage from "./pillars/DataPage";
-import Parliament from "./parliament/Parliament";
-import ParliamentAbout from "./parliament/ParliamentAbout";
+import Jobs from "./jobs/Jobs";
 import About from "./pillars/About";
 import Contribute from "./pillars/Contribute";
 import Placeholder from "./pillars/Placeholder";
@@ -185,6 +184,11 @@ export default function App() {
       replace("data", ...segments);
       return;
     }
+    // The Parliament tab (Hansard Highlights) is retired.
+    if (first === "parliament") {
+      replace("data");
+      return;
+    }
     if (first === "challenges") {
       replace("policy", ...segments.slice(1));
       return;
@@ -210,14 +214,9 @@ export default function App() {
   const isDashboard = !section || section === "dashboard";
   const isData = section === "data";
   const isPolicy = section === "policy";
-  const isParliament = section === "parliament";
+  const isJobs = section === "jobs";
   const isAbout = section === "about";
   const isContribute = section === "contribute";
-
-  // Parliament section: optional sitting date in segments[1] (YYYY-MM-DD).
-  const parliamentDate = isParliament && segments[1] && /^\d{4}-\d{2}-\d{2}$/.test(segments[1])
-    ? segments[1]
-    : null;
 
   // Data section: derive pillar / topic / subtopic from segments[1..3]
   const dataPillarKey = isData && segments[1] && PILLARS[segments[1]] ? segments[1] : null;
@@ -289,14 +288,8 @@ export default function App() {
       document.title = policyTopicConfig
         ? `${policyTopicConfig.label} — Policy — ${base}`
         : `Policy — ${base}`;
-    } else if (isParliament) {
-      if (segments[1] === "about") {
-        document.title = `About — Parliament — ${base}`;
-      } else {
-        document.title = parliamentDate
-          ? `Parliament — ${parliamentDate} — ${base}`
-          : `Parliament — ${base}`;
-      }
+    } else if (isJobs) {
+      document.title = `Public Appointments — Jobs — ${base}`;
     } else if (isAbout) {
       document.title = `About — ${base}`;
     } else if (isContribute) {
@@ -305,8 +298,8 @@ export default function App() {
       document.title = base;
     }
   }, [
-    segments, isDashboard, isData, isPolicy, isParliament, isAbout, isContribute,
-    parliamentDate, dataPillarConfig, dataTopicConfig, dataSubtopicConfig, policyTopicConfig,
+    segments, isDashboard, isData, isPolicy, isJobs, isAbout, isContribute,
+    dataPillarConfig, dataTopicConfig, dataSubtopicConfig, policyTopicConfig,
   ]);
 
   // ── Section-aware navigation helpers ──────────────────────────────
@@ -338,12 +331,17 @@ export default function App() {
       }}
     >
       <div style={{ maxWidth: 1280, margin: "0 auto", padding: isMobile ? "0 12px" : "0 28px" }}>
-        <Header
-          onHome={() => navigate("data")}
-          onNavigate={searchNavigate}
-          onAskOpen={() => setAskOpen(true)}
-          isMobile={isMobile}
-        />
+        {/* Jobs is a dense listing, so it drops the site header and keeps only the tabs. */}
+        {isJobs ? (
+          <div style={{ height: isMobile ? 12 : 20 }} />
+        ) : (
+          <Header
+            onHome={() => navigate("data")}
+            onNavigate={searchNavigate}
+            onAskOpen={() => setAskOpen(true)}
+            isMobile={isMobile}
+          />
+        )}
         {/* Ask feature temporarily disabled
         <AskPanel open={askOpen} onClose={() => setAskOpen(false)} isMobile={isMobile} />
         */}
@@ -451,11 +449,8 @@ export default function App() {
           </div>
         )}
 
-        {/* Parliament */}
-        {isParliament && segments[1] === "about" && <ParliamentAbout navigate={navigate} />}
-        {isParliament && segments[1] !== "about" && (
-          <Parliament date={parliamentDate} navigate={navigate} />
-        )}
+        {/* Jobs */}
+        {isJobs && <Jobs isMobile={isMobile} />}
 
         {/* Static pages */}
         {isAbout && <About />}

@@ -15,18 +15,20 @@
  *      Free-text posts; closing date is extracted from the text. Pay and term
  *      are normally only in the candidate pack, so are left blank.
  *
- * Experimental: output is not a sob-dataset-v1 file and is not wired into the
- * site. Usage: node scripts/public-appointments/fetch.js [--out path] [--closed-days 60]
+ * Output is not a sob-dataset-v1 file; it feeds the /jobs tab directly.
+ * Usage: node scripts/public-appointments/fetch.js [--out path] [--prev path] [--closed-days 60]
  *
- * Outputs: data/experiments/public-appointments.json
+ * Outputs: public/data/jobs/public-appointments.json (read by src/jobs/Jobs.jsx)
  */
-import { writeFileSync, mkdirSync } from "fs";
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from "fs";
 import { dirname } from "path";
 
 const args = process.argv.slice(2);
 const argVal = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
-const OUT = argVal("--out", "data/experiments/public-appointments.json");
+const OUT = argVal("--out", "public/data/jobs/public-appointments.json");
 const CLOSED_DAYS = Number(argVal("--closed-days", 60));
+// Previous output, used to carry forward NHS adverts after NHS England removes them.
+const PREV = argVal("--prev", OUT);
 
 const CO_BASE = "https://apply-for-public-appointment.service.gov.uk";
 const NHS_API = "https://www.england.nhs.uk/non-executive-opportunities/wp-json/wp/v2/posts";
@@ -286,6 +288,28 @@ async function fetchNHS() {
 // ── Main ────────────────────────────────────────────────────────────────
 const co = await fetchCabinetOffice();
 const nhs = await fetchNHS();
+
+// NHS England deletes adverts once they close, so its "closed" roles only exist
+// in our own earlier snapshots. Carry forward any NHS role from the previous
+// output that is no longer listed, provided its deadline has passed and falls
+// within the closed window. Roles that vanish before their deadline are treated
+// as withdrawn and dropped.
+{
+  const today = new Date().toISOString().slice(0, 10);
+  const cutoff = new Date(Date.now() - CLOSED_DAYS * 864e5).toISOString().slice(0, 10);
+  const seen = new Set(nhs.map((r) => r.id));
+  let carried = 0;
+  if (existsSync(PREV)) {
+    for (const r of JSON.parse(readFileSync(PREV, "utf-8")).roles || []) {
+      if (r.source !== "nhs-england" || seen.has(r.id) || !r.deadline) continue;
+      if (r.deadline >= today || r.deadline < cutoff) continue;
+      nhs.push({ ...r, status: "closed" });
+      seen.add(r.id);
+      carried++;
+    }
+  }
+  console.log(`  ${carried} closed NHS roles carried forward from ${PREV}`);
+}
 const roles = [...co.records, ...nhs].sort((a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
 
 const out = {

@@ -92,8 +92,8 @@ Other standard components:
 - `src/components/Legend.jsx` — shared legend component
 - `src/components/MethodologyBreak.jsx` — renders methodology break reference lines
 - `src/theme/` — palette, chart styles
-- `parliament/` — Hansard Highlights pipeline (Python) and per-day output JSON; powers the /parliament tab
-- `src/parliament/` — React components for the /parliament tab
+- `parliament/` — Hansard Highlights pipeline (Python), retired
+- `src/jobs/` — the /jobs tab (public appointments)
 
 ## Commands
 - `npm run dev` — local dev server
@@ -101,10 +101,13 @@ Other standard components:
 - `node scripts/validate-data.js` — validate all data files
 - `node scripts/generate-catalog.js` — regenerate data/catalog.json
 - `node scripts/sync-api-data.js` — sync public/data/ → public/api/data/ (run after any data update)
-- `node scripts/sync-parliament-data.js` — publish parliament/output/ → public/data/parliament/ (run after the Hansard pipeline)
+- `node scripts/public-appointments/fetch.js` — refresh the /jobs data
 
-## Parliament tab
-The `/parliament` tab is Hansard Highlights — a daily, non-partisan digest of the House of Commons. The pipeline (fetch → editorial analysis → resolve → captions) lives in `parliament/`; see `parliament/INTEGRATION.md` for the full daily routine and the load-bearing editorial standards. The editorial selection step is done by hand in Claude Code each sitting day, never by an automated API call. After running the pipeline, `node scripts/sync-parliament-data.js` publishes the day to `public/data/parliament/`, and `src/parliament/` renders it with SOB styling. The Open Parliament Licence attribution and "fair and accurate report of parliamentary proceedings" notice are the legal basis and must not be removed.
+## Jobs tab
+The `/jobs` tab (`src/jobs/Jobs.jsx`) lists open public appointments (chairs, NEDs, board members) from the Cabinet Office public appointments service and NHS England. Refresh with `node scripts/public-appointments/fetch.js`, which writes `public/data/jobs/public-appointments.json`. NHS England deletes adverts once they close, so the fetcher carries closed NHS roles forward from the previous file; always refresh in place rather than to a fresh path. `.github/workflows/jobs-refresh.yml` runs this daily at 06:30 UTC and commits the file, and `deploy.yml` redeploys when it completes. The file is not sob-dataset-v1 and is not synced to the API or catalog.
+
+## Parliament tab (retired)
+The `/parliament` tab (Hansard Highlights) was retired in December 2026 and `/parliament` now redirects to `/data`. Its published data was moved to `parliament/retired-public-data/` so it is no longer served, and `scripts/sync-parliament-data.js` refuses to run without `--force`. The pipeline code in `parliament/` and components in `src/parliament/` are kept but unused.
 
 ## Guidance
 - write single-line commands instead of multiline (e.g., using && or ; instead of newlines) to avoid warning.

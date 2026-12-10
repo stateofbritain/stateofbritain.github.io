@@ -4,7 +4,7 @@ import { track } from "../analytics";
 const TABS = [
   { key: "data",       label: "Data",       path: ["data"] },
   { key: "policy",     label: "Policy",     path: ["policy"] },
-  { key: "parliament", label: "Parliament", path: ["parliament"] },
+  { key: "jobs",       label: "Jobs",       path: ["jobs"] },
 ];
 
 const ACCENT = P.sienna;

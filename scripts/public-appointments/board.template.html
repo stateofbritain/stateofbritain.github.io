@@ -68,22 +68,17 @@ h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(34px, 6vw, 52
   .summary div:nth-child(n+3) { border-top: 1px solid var(--rule); }
 }
 
-/* Deadline calendar */
 section { margin-top: 40px; }
 h2 { font-family: var(--serif); font-size: 24px; margin: 0 0 4px; }
 .note { color: var(--muted); font-size: 14px; margin: 0 0 14px; max-width: 70ch; }
-.cal-box { background: var(--card); border: 1px solid var(--rule); border-radius: 4px; padding: 16px 16px 10px; overflow-x: auto; }
-.cal-box svg { display: block; min-width: 640px; width: 100%; height: auto; }
-.cal-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 8px; }
-.sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
-.cal-dot { cursor: pointer; }
-.cal-dot:hover, .cal-dot:focus { stroke: var(--ink); stroke-width: 2; outline: none; }
 
 /* Controls */
 .controls { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 12px; border-bottom: 1px solid var(--rule-strong); display: grid; gap: 10px; }
 .row { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
-.search { flex: 1 1 240px; min-width: 0; font: inherit; font-size: 15px; padding: 8px 12px; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--card); color: var(--ink); }
-#dept { width: 260px; }
+.search { flex: 1 1 200px; min-width: 0; font: inherit; font-size: 15px; padding: 8px 12px; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--card); color: var(--ink); }
+#dept { width: 200px; }
+.roles-head { display: flex; align-items: baseline; gap: 16px; }
+.roles-head .count { margin-left: 0; }
 select { font-family: var(--mono); font-size: 12px; padding: 8px 10px; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--card); color: var(--ink); max-width: 100%; }
 .seg { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 4px; overflow: hidden; }
 .seg button { font-family: var(--mono); font-size: 12px; padding: 7px 11px; border: 0; background: var(--card); color: var(--muted); cursor: pointer; }
@@ -93,7 +88,7 @@ select { font-family: var(--mono); font-size: 12px; padding: 8px 10px; border: 1
 
 /* Role list */
 .list { list-style: none; margin: 0; padding: 0; }
-.role { display: grid; grid-template-columns: 88px minmax(0, 1fr) 260px; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--rule); }
+.role { display: grid; grid-template-columns: 88px minmax(0, 1fr) 290px; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--rule); }
 .role.flash { animation: flash 1.6s ease-out; }
 @keyframes flash { from { background: var(--parchment); } to { background: transparent; } }
 .due { font-family: var(--mono); text-align: left; }
@@ -113,10 +108,10 @@ select { font-family: var(--mono); font-size: 12px; padding: 8px 10px; border: 1
 .role h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .org { font-size: 15px; }
 .dept { font-size: 14px; color: var(--muted); }
-.facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: 14px; align-content: start; }
-.facts dt { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); padding-top: 2px; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; font-size: 16px; align-content: start; }
+.facts dt { font-family: var(--mono); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); padding-top: 2px; }
 .facts dd { margin: 0; font-variant-numeric: tabular-nums; }
-.facts .est { display: block; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.facts .est { display: block; font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
 .facts .na { color: var(--faint); font-style: italic; }
 details { margin-top: 10px; }
 summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor: pointer; width: fit-content; }
@@ -142,54 +137,31 @@ summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor:
   <header>
     <div class="eyebrow">State of Britain · Experimental</div>
     <h1>Public Appointments Board</h1>
-    <p class="standfirst">Open chair, non-executive and board member roles on UK public bodies, collected from the Cabinet Office public appointments service and NHS England. Most are part-time, fixed-term ministerial appointments.</p>
+    <p class="standfirst">Open chair, non-executive and board member roles on UK public bodies.</p>
     <div class="meta" id="meta"></div>
   </header>
 
-  <div class="summary" id="summary"></div>
-
-  <section aria-labelledby="cal-h">
-    <h2 id="cal-h">Closing Dates</h2>
-    <p class="note">Each mark is one advert, placed on its application deadline. Larger marks advertise more than one seat. Select a mark to jump to the role.</p>
-    <div class="cal-box"><svg id="cal" role="img" aria-label="Application deadlines for open roles over the coming weeks"></svg></div>
-    <div class="cal-legend">
-      <span><i class="sw" style="background:var(--teal)"></i>Cabinet Office service</span>
-      <span><i class="sw" style="background:var(--nhs)"></i>NHS England</span>
-      <span><i class="sw" style="background:transparent;border:1.5px solid var(--ink)"></i>Chair role (ring)</span>
-    </div>
-  </section>
-
   <section aria-labelledby="roles-h">
-    <h2 id="roles-h">Roles</h2>
+    <div class="roles-head"><h2 id="roles-h">Roles</h2><span class="count" id="count" aria-live="polite"></span></div>
     <div class="controls">
       <div class="row">
         <input class="search" id="q" type="search" placeholder="Search role, organisation or skill" aria-label="Search roles">
-        <div class="seg" id="status" role="group" aria-label="Status">
-          <button type="button" data-v="open" aria-pressed="true">Open</button>
-          <button type="button" data-v="closed" aria-pressed="false">Recently closed</button>
-        </div>
-      </div>
-      <div class="row">
-        <div class="seg" id="source" role="group" aria-label="Source">
-          <button type="button" data-v="" aria-pressed="true">All</button>
-          <button type="button" data-v="cabinet-office" aria-pressed="false">Cabinet Office</button>
-          <button type="button" data-v="nhs-england" aria-pressed="false">NHS</button>
-        </div>
-        <select id="cat" aria-label="Role type">
-          <option value="">All role types</option>
-          <option value="Chair (or equivalent)">Chairs</option>
-          <option value="Member (or equivalent)">Members and NEDs</option>
-          <option value="Individual office holder">Office holders</option>
-          <option value="other">Other</option>
+        <select id="sort" aria-label="Sort by">
+          <option value="deadline">Closing soonest</option>
+          <option value="opened">Newest</option>
+          <option value="pay">Highest paid</option>
+          <option value="dayrate">Highest day rate</option>
         </select>
         <select id="dept" aria-label="Sponsor department"><option value="">All departments</option></select>
-        <select id="sort" aria-label="Sort">
-          <option value="deadline">Closing soonest</option>
-          <option value="opened">Newest advert</option>
-          <option value="pay">Pay (annual, highest)</option>
-          <option value="dayrate">Day rate (highest)</option>
-        </select>
-        <span class="count" id="count" aria-live="polite"></span>
+        <div class="seg" id="source" role="group" aria-label="Source">
+          <button type="button" data-v="" aria-pressed="true">All</button>
+          <button type="button" data-v="cabinet-office" aria-pressed="false">Government</button>
+          <button type="button" data-v="nhs-england" aria-pressed="false">NHS</button>
+        </div>
+        <div class="seg" id="status" role="group" aria-label="Status">
+          <button type="button" data-v="open" aria-pressed="true">Open</button>
+          <button type="button" data-v="closed" aria-pressed="false">Closed</button>
+        </div>
       </div>
     </div>
     <ol class="list" id="list"></ol>
@@ -209,7 +181,7 @@ summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor:
     <div>
       <h4>Coverage</h4>
       <p>NHS adverts usually set out pay and term in the candidate pack rather than the advert text, so these fields are blank. Scottish, Welsh and Northern Ireland appointments are advertised separately and are not yet included. Some senior roles are advertised only through recruitment firms.</p>
-      <p>"Recently closed" shows Cabinet Office adverts whose deadline fell in the 60 days before collection.</p>
+      <p>"Closed" shows adverts whose deadline fell in the 60 days before collection. NHS England removes adverts once they close, so closed NHS roles are those this board recorded while they were open.</p>
     </div>
   </footer>
 </div>
@@ -237,19 +209,7 @@ summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor:
   // Meta and summary
   var open = ROLES.filter(function (r) { return r.status === "open"; });
   var src = DATA.sources[0];
-  document.getElementById("meta").innerHTML =
-    "<span>Collected " + collected.getDate() + " " + MONTH_FULL[collected.getMonth()] + " " + collected.getFullYear() + "</span>" +
-    "<span>" + open.filter(function (r) { return r.source === "cabinet-office"; }).length + " Cabinet Office · " + open.filter(function (r) { return r.source === "nhs-england"; }).length + " NHS England</span>" +
-    (src.archiveClosedTotal ? "<span>" + src.archiveClosedTotal.toLocaleString("en-GB") + " closed adverts in the Cabinet Office archive</span>" : "");
-  var seats = open.reduce(function (a, r) { return a + (r.vacancies || 1); }, 0);
-  var soon = open.filter(function (r) { var n = daysLeft(r); return n != null && n >= 0 && n <= 7; }).length;
-  var summ = [
-    [open.length, "open adverts"],
-    [seats, "seats advertised"],
-    [open.filter(isChair).length, "chair roles"],
-    [soon, "close within 7 days"]
-  ];
-  document.getElementById("summary").innerHTML = summ.map(function (s) { return "<div><b>" + s[0] + "</b><span>" + s[1] + "</span></div>"; }).join("");
+  document.getElementById("meta").innerHTML = "<span>Updated " + collected.getDate() + " " + MONTH_FULL[collected.getMonth()] + " " + collected.getFullYear() + "</span>";
 
   // Department options
   var depts = {};
@@ -259,61 +219,6 @@ summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor:
     var o = document.createElement("option"); o.value = k; o.textContent = k + (depts[k] ? " (" + depts[k] + " open)" : ""); deptSel.appendChild(o);
   });
 
-  // Deadline calendar
-  function drawCalendar() {
-    var svg = document.getElementById("cal");
-    var dated = open.filter(function (r) { return r.deadline; });
-    if (!dated.length) return;
-    var start = new Date(today); start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
-    var last = dated.reduce(function (m, r) { var x = d(r.deadline); return x > m ? x : m; }, today);
-    var weeks = Math.max(5, Math.ceil((last - start) / MS / 7) + 1);
-    var W = 1000, padL = 8, padR = 8, top = 30, laneH = 22;
-    var dayW = (W - padL - padR) / (weeks * 7);
-    var byDay = {};
-    dated.forEach(function (r) { (byDay[r.deadline] = byDay[r.deadline] || []).push(r); });
-    var maxStack = Object.keys(byDay).reduce(function (m, k) { return Math.max(m, byDay[k].length); }, 1);
-    var H = top + maxStack * laneH + 40;
-    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
-    var css = getComputedStyle(document.documentElement);
-    var col = { rule: css.getPropertyValue("--rule-strong"), muted: css.getPropertyValue("--muted"), ink: css.getPropertyValue("--ink"), teal: css.getPropertyValue("--teal"), nhs: css.getPropertyValue("--nhs"), sienna: css.getPropertyValue("--sienna"), wash: css.getPropertyValue("--sienna-wash") };
-    var html = "";
-    var baseY = top + maxStack * laneH + 6;
-    // weekends shading and week labels
-    for (var w = 0; w < weeks; w++) {
-      var x0 = padL + w * 7 * dayW;
-      var wd = new Date(start.getTime() + w * 7 * MS);
-      html += '<line x1="' + x0 + '" x2="' + x0 + '" y1="' + (top - 8) + '" y2="' + baseY + '" stroke="' + col.rule + '" stroke-width="1"/>';
-      html += '<text x="' + (x0 + 4) + '" y="' + (top - 14) + '" font-family="DM Mono, monospace" font-size="11" fill="' + col.muted + '">w/c ' + wd.getDate() + " " + MON[wd.getMonth()] + "</text>";
-    }
-    html += '<line x1="' + padL + '" x2="' + (W - padR) + '" y1="' + baseY + '" y2="' + baseY + '" stroke="' + col.ink + '" stroke-width="1"/>';
-    // next 7 days band
-    var tx = padL + ((today - start) / MS) * dayW;
-    html += '<rect x="' + tx + '" y="' + (top - 8) + '" width="' + (8 * dayW) + '" height="' + (baseY - top + 8) + '" fill="' + col.wash + '"/>';
-    html += '<line x1="' + tx + '" x2="' + tx + '" y1="' + (top - 8) + '" y2="' + (baseY + 6) + '" stroke="' + col.sienna + '" stroke-width="1.5"/>';
-    html += '<text x="' + tx + '" y="' + (baseY + 22) + '" font-family="DM Mono, monospace" font-size="11" fill="' + col.sienna + '" text-anchor="start">Today</text>';
-    Object.keys(byDay).sort().forEach(function (k) {
-      var x = padL + ((d(k) - start) / MS + 0.5) * dayW;
-      byDay[k].sort(function (a, b) { return a.source.localeCompare(b.source); }).forEach(function (r, i) {
-        var y = baseY - 12 - i * laneH;
-        var rad = Math.min(9, 4.5 + Math.sqrt(r.vacancies || 1) * 1.6);
-        var fill = r.source === "nhs-england" ? col.nhs : col.teal;
-        html += '<circle class="cal-dot" tabindex="0" data-id="' + r.id + '" cx="' + x + '" cy="' + y + '" r="' + rad + '" fill="' + fill + '"' + (isChair(r) ? ' stroke="' + col.ink + '" stroke-width="2"' : ' fill-opacity="0.85"') + '><title>' + esc(r.title + ", " + (r.organisation || "") + ". Closes " + fmtDate(r.deadline)) + "</title></circle>";
-      });
-    });
-    svg.innerHTML = html;
-  }
-  drawCalendar();
-  document.getElementById("cal").addEventListener("click", jump);
-  document.getElementById("cal").addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); jump(e); } });
-  function jump(e) {
-    var id = e.target.getAttribute && e.target.getAttribute("data-id"); if (!id) return;
-    state.status = "open"; state.source = ""; state.cat = ""; state.dept = ""; state.q = "";
-    syncControls(); render();
-    var el = document.getElementById("r-" + id);
-    if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
-  }
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawCalendar);
-  new MutationObserver(drawCalendar).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 
   // Filters
   var state = { q: "", status: "open", source: "", cat: "", dept: "", sort: "deadline" };
@@ -326,23 +231,20 @@ summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor:
   }
   seg("status", "status"); seg("source", "source");
   document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
-  ["cat", "dept", "sort"].forEach(function (k) { document.getElementById(k).addEventListener("change", function (e) { state[k] = e.target.value; render(); }); });
+  ["sort", "dept"].forEach(function (k) { document.getElementById(k).addEventListener("change", function (e) { state[k] = e.target.value; render(); }); });
   function syncControls() {
     ["status", "source"].forEach(function (id) {
       document.querySelectorAll("#" + id + " button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-v") === state[id])); });
     });
     document.getElementById("q").value = state.q;
-    document.getElementById("cat").value = state.cat;
-    document.getElementById("dept").value = state.dept;
     document.getElementById("sort").value = state.sort;
+    document.getElementById("dept").value = state.dept;
   }
 
   function matches(r) {
     if (r.status !== state.status) return false;
     if (state.source && r.source !== state.source) return false;
     if (state.dept && r.department !== state.dept) return false;
-    if (state.cat === "other") { if (r.category === "Chair (or equivalent)" || r.category === "Member (or equivalent)" || r.category === "Individual office holder") return false; }
-    else if (state.cat && r.category !== state.cat) return false;
     if (state.q) {
       var hay = [r.title, r.organisation, r.department, r.location, (r.skills || []).join(" "), (r.sectors || []).join(" "), r.summary].join(" ").toLowerCase();
       var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -364,7 +266,7 @@ summary { font-family: var(--mono); font-size: 12px; color: var(--teal); cursor:
     var due = '<div class="due' + (closed ? " closed" : n != null && n <= 7 ? " soon" : "") + '">' +
       (dd ? '<div class="d">' + dd.getDate() + '</div><div class="m">' + MON[dd.getMonth()] + " " + dd.getFullYear() + "</div>" : '<div class="m">No date</div>') +
       '<div class="left">' + left + "</div></div>";
-    var chips = '<span class="chip ' + (r.source === "nhs-england" ? "nhs" : "co") + '">' + (r.source === "nhs-england" ? "NHS England" : "Cabinet Office") + "</span>";
+    var chips = '<span class="chip ' + (r.source === "nhs-england" ? "nhs" : "co") + '">' + (r.source === "nhs-england" ? "NHS England" : "Government") + "</span>";
     if (r.category && r.category !== "Other") chips += '<span class="chip' + (isChair(r) ? " chair" : "") + '">' + esc(r.category.replace(" (or equivalent)", "")) + "</span>";
     if (r.vacancies > 1) chips += '<span class="chip">' + r.vacancies + " seats</span>";
     if (r.regulated) chips += '<span class="chip" title="Regulated by the Commissioner for Public Appointments">Regulated</span>';

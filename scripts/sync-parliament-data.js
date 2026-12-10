@@ -17,6 +17,14 @@
  */
 
 import { readdirSync, copyFileSync, mkdirSync, readFileSync, writeFileSync, existsSync } from "fs";
+
+// The /parliament tab is retired (December 2026) and its data was moved to
+// parliament/retired-public-data/ so the site no longer serves it. Refuse to
+// republish unless explicitly forced.
+if (!process.argv.includes("--force")) {
+  console.error("The Parliament tab is retired; not publishing to public/data/parliament. Pass --force to override.");
+  process.exit(1);
+}
 import { join } from "path";
 
 const ROOT = join(import.meta.dirname, "..");
