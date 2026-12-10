@@ -35,7 +35,6 @@ const CSS = `
 .jb-seg button { font-family: ${MONO}; font-size: 12px; padding: 7px 11px; border: 0; background: ${P.bgCard}; color: ${P.textMuted}; cursor: pointer; }
 .jb-seg button + button { border-left: 1px solid ${P.borderStrong}; }
 .jb-seg button[aria-pressed="true"] { background: ${P.navy}; color: ${P.bg}; }
-.jb-count { font-family: ${MONO}; font-size: 12px; color: ${P.textMuted}; margin-top: 10px; }
 .jb-list { list-style: none; margin: 0; padding: 0; }
 .jb-role { display: grid; grid-template-columns: 88px minmax(0, 1fr) 290px; gap: 18px; padding: 20px 0; border-bottom: 1px solid ${P.border}; }
 .jb-due { font-family: ${MONO}; }
@@ -190,7 +189,6 @@ export default function Jobs() {
     }).sort(SORTS[sort].fn(status));
   }, [roles, q, status, source, dept, sort]);
 
-  const seats = rows.reduce((a, r) => a + (r.vacancies || 1), 0);
   const updated = data ? new Date(data.generated) : null;
 
   const seg = (value, set, options, label) => (
@@ -226,9 +224,6 @@ export default function Jobs() {
             </select>
             {seg(source, setSource, [["", "All"], ["cabinet-office", "Government"], ["nhs-england", "NHS"]], "Source")}
             {seg(status, setStatus, [["open", "Open"], ["closed", "Closed"]], "Status")}
-          </div>
-          <div className="jb-count" aria-live="polite">
-            {rows.length} {rows.length === 1 ? "advert" : "adverts"} · {seats} {seats === 1 ? "seat" : "seats"}
           </div>
 
           <ol className="jb-list">
