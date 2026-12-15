@@ -3,7 +3,7 @@
   "id": "co2-intensity",
   "pillar": "foundations",
   "topic": "energy",
-  "generated": "2026-12-13",
+  "generated": "2026-12-15",
   "sources": [
     {
       "id": "neso-carbon-intensity",
@@ -14,8 +14,8 @@
     }
   ],
   "snapshot": {
-    "intensity": 131,
-    "intensityPeriod": "2026-11",
+    "intensity": 72,
+    "intensityPeriod": "2026-12",
     "intensityUnit": "gCO2/kWh"
   },
   "series": {
@@ -116,6 +116,10 @@
         {
           "period": "2026-11",
           "intensity": 131
+        },
+        {
+          "period": "2026-12",
+          "intensity": 72
         }
       ]
     },
@@ -131,7 +135,7 @@
         },
         {
           "year": 2026,
-          "intensity": 115
+          "intensity": 111
         }
       ]
     }

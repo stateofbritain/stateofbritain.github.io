@@ -3,7 +3,7 @@
   "id": "steel-consumption",
   "pillar": "foundations",
   "topic": "housing",
-  "generated": "2026-12-13",
+  "generated": "2026-12-15",
   "sources": [
     {
       "id": "hmrc-ots-72-finished",
@@ -28,11 +28,11 @@
     }
   ],
   "snapshot": {
-    "apparentConsumption": 706189,
-    "productionTonnes": 422933,
-    "finishedImports": 373242,
-    "finishedExports": 89986,
-    "consumptionMonth": "2026-09",
+    "apparentConsumption": 800125,
+    "productionTonnes": 427508,
+    "finishedImports": 494951,
+    "finishedExports": 122334,
+    "consumptionMonth": "2026-10",
     "consumptionUnit": "tonnes / month"
   },
   "series": {
@@ -42,14 +42,6 @@
       "unit": "tonnes / month",
       "description": "Apparent UK steel consumption: production (K23I × 2022 baseline) + finished imports - finished exports. Tracks the World Steel Association apparent-steel-use methodology at monthly cadence.",
       "data": [
-        {
-          "month": "2023-10",
-          "productionTonnes": 478341,
-          "productionIndex": 94.1,
-          "finishedImports": 431898,
-          "finishedExports": 212133,
-          "apparentConsumption": 698106
-        },
         {
           "month": "2023-11",
           "productionTonnes": 477325,
@@ -262,73 +254,81 @@
           "month": "2026-01",
           "productionTonnes": 283650,
           "productionIndex": 55.8,
-          "finishedImports": 466314,
+          "finishedImports": 466362,
           "finishedExports": 136838,
-          "apparentConsumption": 613126
+          "apparentConsumption": 613174
         },
         {
           "month": "2026-02",
           "productionTonnes": 393958,
           "productionIndex": 77.5,
-          "finishedImports": 386917,
+          "finishedImports": 386989,
           "finishedExports": 142286,
-          "apparentConsumption": 638589
+          "apparentConsumption": 638661
         },
         {
           "month": "2026-03",
           "productionTonnes": 439708,
           "productionIndex": 86.5,
-          "finishedImports": 450541,
+          "finishedImports": 450634,
           "finishedExports": 188264,
-          "apparentConsumption": 701985
+          "apparentConsumption": 702078
         },
         {
           "month": "2026-04",
           "productionTonnes": 428525,
           "productionIndex": 84.3,
-          "finishedImports": 620846,
+          "finishedImports": 620916,
           "finishedExports": 141701,
-          "apparentConsumption": 907670
+          "apparentConsumption": 907740
         },
         {
           "month": "2026-05",
           "productionTonnes": 427508,
           "productionIndex": 84.1,
-          "finishedImports": 524797,
+          "finishedImports": 524917,
           "finishedExports": 135948,
-          "apparentConsumption": 816357
+          "apparentConsumption": 816477
         },
         {
           "month": "2026-06",
           "productionTonnes": 429541,
           "productionIndex": 84.5,
-          "finishedImports": 568171,
+          "finishedImports": 568308,
           "finishedExports": 125277,
-          "apparentConsumption": 872435
+          "apparentConsumption": 872572
         },
         {
           "month": "2026-07",
           "productionTonnes": 423950,
           "productionIndex": 83.4,
-          "finishedImports": 636634,
-          "finishedExports": 99991,
-          "apparentConsumption": 960593
+          "finishedImports": 636696,
+          "finishedExports": 99994,
+          "apparentConsumption": 960652
         },
         {
           "month": "2026-08",
           "productionTonnes": 434116,
           "productionIndex": 85.4,
-          "finishedImports": 319492,
+          "finishedImports": 319545,
           "finishedExports": 72334,
-          "apparentConsumption": 681274
+          "apparentConsumption": 681327
         },
         {
           "month": "2026-09",
           "productionTonnes": 422933,
           "productionIndex": 83.2,
-          "finishedImports": 373242,
-          "finishedExports": 89986,
-          "apparentConsumption": 706189
+          "finishedImports": 373471,
+          "finishedExports": 90062,
+          "apparentConsumption": 706342
+        },
+        {
+          "month": "2026-10",
+          "productionTonnes": 427508,
+          "productionIndex": 84.1,
+          "finishedImports": 494951,
+          "finishedExports": 122334,
+          "apparentConsumption": 800125
         }
       ]
     }
