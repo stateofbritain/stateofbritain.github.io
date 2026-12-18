@@ -3,7 +3,7 @@
   "id": "pgms-dependency",
   "pillar": "state",
   "topic": "sovereignCapability",
-  "generated": "2026-11-18",
+  "generated": "2026-12-18",
   "sources": [
     {
       "id": "hmrc-ots-pgms",
@@ -29,13 +29,13 @@
   ],
   "snapshot": {
     "title": "Platinum-group metals",
-    "month": "2026-09",
-    "production": 200638184,
+    "month": "2026-10",
+    "production": 223168041,
     "imports": {
-      "aligned": 266518363,
-      "neutral": 201402440,
-      "low": 33740,
-      "unknown": 201220
+      "aligned": 232249042,
+      "neutral": 287044450,
+      "low": 14041,
+      "unknown": 1417895
     },
     "exports": {
       "aligned": 0,
@@ -43,9 +43,9 @@
       "low": 0,
       "unknown": 0
     },
-    "alignedShare": 39.9,
+    "alignedShare": 31.2,
     "domesticShare": 30,
-    "partnersTracked": 38,
+    "partnersTracked": 39,
     "windowMonths": 24,
     "metric": "value",
     "unit": "£ / month",
@@ -62,26 +62,6 @@
       "unit": "£ / month",
       "description": "Composite monthly UK PGM imports across platinum, palladium, rhodium.",
       "data": [
-        {
-          "month": "2024-10",
-          "production": 82246993,
-          "imports": {
-            "aligned": 93087796,
-            "neutral": 89488931,
-            "low": 8956530,
-            "unknown": 376395
-          },
-          "exports": {
-            "aligned": 0,
-            "neutral": 0,
-            "low": 0,
-            "unknown": 0
-          },
-          "totalImports": 191909652,
-          "totalExports": 0,
-          "alignedShare": 34,
-          "domesticShare": 30
-        },
         {
           "month": "2024-11",
           "production": 154218417,
@@ -524,9 +504,9 @@
         },
         {
           "month": "2026-09",
-          "production": 200638184,
+          "production": 200632030,
           "imports": {
-            "aligned": 266518363,
+            "aligned": 266504003,
             "neutral": 201402440,
             "low": 33740,
             "unknown": 201220
@@ -537,9 +517,29 @@
             "low": 0,
             "unknown": 0
           },
-          "totalImports": 468155763,
+          "totalImports": 468141403,
           "totalExports": 0,
-          "alignedShare": 39.9,
+          "alignedShare": 39.8,
+          "domesticShare": 30
+        },
+        {
+          "month": "2026-10",
+          "production": 223168041,
+          "imports": {
+            "aligned": 232249042,
+            "neutral": 287044450,
+            "low": 14041,
+            "unknown": 1417895
+          },
+          "exports": {
+            "aligned": 0,
+            "neutral": 0,
+            "low": 0,
+            "unknown": 0
+          },
+          "totalImports": 520725428,
+          "totalExports": 0,
+          "alignedShare": 31.2,
           "domesticShare": 30
         }
       ]
@@ -556,7 +556,7 @@
           "alignmentPct": 56,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 4700205424,
+          "importTonnes": 4891851115,
           "exportTonnes": 0
         },
         {
@@ -565,7 +565,7 @@
           "alignmentPct": 84.3,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 1182576557,
+          "importTonnes": 1287159036,
           "exportTonnes": 0
         },
         {
@@ -574,7 +574,7 @@
           "alignmentPct": 91.6,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 909570387,
+          "importTonnes": 913551700,
           "exportTonnes": 0
         },
         {
@@ -583,7 +583,7 @@
           "alignmentPct": 92.8,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 785719618,
+          "importTonnes": 798202119,
           "exportTonnes": 0
         },
         {
@@ -592,7 +592,7 @@
           "alignmentPct": 46.4,
           "bucket": "low",
           "classifySource": "voeten",
-          "importTonnes": 571429550,
+          "importTonnes": 562487061,
           "exportTonnes": 0
         },
         {
@@ -601,7 +601,7 @@
           "alignmentPct": 81.5,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 422554893,
+          "importTonnes": 419978993,
           "exportTonnes": 0
         },
         {
@@ -610,7 +610,7 @@
           "alignmentPct": 92.8,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 393778097,
+          "importTonnes": 389292206,
           "exportTonnes": 0
         },
         {
@@ -619,7 +619,7 @@
           "alignmentPct": 89.1,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 366321380,
+          "importTonnes": 372182665,
           "exportTonnes": 0
         },
         {
@@ -628,7 +628,7 @@
           "alignmentPct": 86,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 275141952,
+          "importTonnes": 282090660,
           "exportTonnes": 0
         },
         {
@@ -637,7 +637,7 @@
           "alignmentPct": 89.8,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 248859441,
+          "importTonnes": 263202184,
           "exportTonnes": 0
         },
         {
@@ -655,7 +655,7 @@
           "alignmentPct": 91.3,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 77327184,
+          "importTonnes": 75536083,
           "exportTonnes": 0
         },
         {
@@ -664,7 +664,7 @@
           "alignmentPct": 55.9,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 32489238,
+          "importTonnes": 38133672,
           "exportTonnes": 0
         },
         {
@@ -673,7 +673,7 @@
           "alignmentPct": 95.4,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 8354529,
+          "importTonnes": 8403219,
           "exportTonnes": 0
         },
         {
@@ -695,21 +695,21 @@
           "exportTonnes": 0
         },
         {
-          "iso3": "TWN",
-          "country": null,
-          "alignmentPct": null,
-          "bucket": "aligned",
-          "classifySource": "override",
-          "importTonnes": 5886839,
-          "exportTonnes": 0
-        },
-        {
           "iso3": "GBR",
           "country": null,
           "alignmentPct": null,
           "bucket": "unknown",
           "classifySource": "unknown",
-          "importTonnes": 4483008,
+          "importTonnes": 5524508,
+          "exportTonnes": 0
+        },
+        {
+          "iso3": "TWN",
+          "country": null,
+          "alignmentPct": null,
+          "bucket": "aligned",
+          "classifySource": "override",
+          "importTonnes": 5368004,
           "exportTonnes": 0
         },
         {
@@ -718,7 +718,7 @@
           "alignmentPct": 82.2,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 3029117,
+          "importTonnes": 3119018,
           "exportTonnes": 0
         },
         {
@@ -727,7 +727,7 @@
           "alignmentPct": 90.1,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 2424646,
+          "importTonnes": 2477627,
           "exportTonnes": 0
         },
         {
@@ -736,7 +736,7 @@
           "alignmentPct": 83.2,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 2369673,
+          "importTonnes": 2421756,
           "exportTonnes": 0
         },
         {
@@ -745,7 +745,7 @@
           "alignmentPct": 60.2,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 1637563,
+          "importTonnes": 1310403,
           "exportTonnes": 0
         },
         {
@@ -754,7 +754,16 @@
           "alignmentPct": 89.6,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 1120421,
+          "importTonnes": 1204348,
+          "exportTonnes": 0
+        },
+        {
+          "iso3": "KEN",
+          "country": "Kenya",
+          "alignmentPct": 58.4,
+          "bucket": "neutral",
+          "classifySource": "voeten",
+          "importTonnes": 654076,
           "exportTonnes": 0
         },
         {
@@ -763,7 +772,7 @@
           "alignmentPct": 92.8,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 640753,
+          "importTonnes": 640142,
           "exportTonnes": 0
         },
         {
@@ -772,7 +781,7 @@
           "alignmentPct": 55.2,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 551888,
+          "importTonnes": 490366,
           "exportTonnes": 0
         },
         {
@@ -799,7 +808,7 @@
           "alignmentPct": 91.7,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 73167,
+          "importTonnes": 67058,
           "exportTonnes": 0
         },
         {
@@ -853,7 +862,7 @@
           "alignmentPct": 86.9,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 4657,
+          "importTonnes": 3379,
           "exportTonnes": 0
         },
         {
@@ -903,12 +912,12 @@
         "platinum": {
           "label": "Platinum",
           "latest": {
-            "month": "2026-09",
+            "month": "2026-10",
             "imports": {
-              "aligned": 91792265,
-              "neutral": 87466407,
-              "low": 33740,
-              "unknown": 201220
+              "aligned": 123355990,
+              "neutral": 182680416,
+              "low": 14041,
+              "unknown": 551680
             },
             "exports": {
               "aligned": 0,
@@ -916,31 +925,11 @@
               "low": 0,
               "unknown": 0
             },
-            "production": 76925842,
-            "alignedShare": 35.8,
+            "production": 131400912,
+            "alignedShare": 28.2,
             "domesticShare": 30
           },
           "monthly": [
-            {
-              "month": "2024-10",
-              "production": 34743265,
-              "imports": {
-                "aligned": 42268144,
-                "neutral": 29608686,
-                "low": 8924027,
-                "unknown": 266762
-              },
-              "exports": {
-                "aligned": 0,
-                "neutral": 0,
-                "low": 0,
-                "unknown": 0
-              },
-              "totalImports": 81067619,
-              "totalExports": 0,
-              "alignedShare": 36.5,
-              "domesticShare": 30
-            },
             {
               "month": "2024-11",
               "production": 60374016,
@@ -1383,9 +1372,9 @@
             },
             {
               "month": "2026-09",
-              "production": 76925842,
+              "production": 76919688,
               "imports": {
-                "aligned": 91792265,
+                "aligned": 91777905,
                 "neutral": 87466407,
                 "low": 33740,
                 "unknown": 201220
@@ -1396,9 +1385,29 @@
                 "low": 0,
                 "unknown": 0
               },
-              "totalImports": 179493632,
+              "totalImports": 179479272,
               "totalExports": 0,
               "alignedShare": 35.8,
+              "domesticShare": 30
+            },
+            {
+              "month": "2026-10",
+              "production": 131400912,
+              "imports": {
+                "aligned": 123355990,
+                "neutral": 182680416,
+                "low": 14041,
+                "unknown": 551680
+              },
+              "exports": {
+                "aligned": 0,
+                "neutral": 0,
+                "low": 0,
+                "unknown": 0
+              },
+              "totalImports": 306602127,
+              "totalExports": 0,
+              "alignedShare": 28.2,
               "domesticShare": 30
             }
           ],
@@ -1409,7 +1418,7 @@
               "alignmentPct": 56,
               "bucket": "neutral",
               "classifySource": "voeten",
-              "importTonnes": 2775799405,
+              "importTonnes": 2923239013,
               "exportTonnes": 0
             },
             {
@@ -1418,7 +1427,7 @@
               "alignmentPct": 84.3,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 659577874,
+              "importTonnes": 722529697,
               "exportTonnes": 0
             },
             {
@@ -1427,7 +1436,7 @@
               "alignmentPct": 46.4,
               "bucket": "low",
               "classifySource": "voeten",
-              "importTonnes": 559650216,
+              "importTonnes": 550740230,
               "exportTonnes": 0
             },
             {
@@ -1436,7 +1445,7 @@
               "alignmentPct": 91.6,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 407655516,
+              "importTonnes": 413628648,
               "exportTonnes": 0
             },
             {
@@ -1445,7 +1454,7 @@
               "alignmentPct": 81.5,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 343509448,
+              "importTonnes": 340974630,
               "exportTonnes": 0
             },
             {
@@ -1454,7 +1463,7 @@
               "alignmentPct": 92.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 337057092,
+              "importTonnes": 340221108,
               "exportTonnes": 0
             },
             {
@@ -1463,7 +1472,7 @@
               "alignmentPct": 92.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 218982797,
+              "importTonnes": 218121416,
               "exportTonnes": 0
             },
             {
@@ -1472,7 +1481,7 @@
               "alignmentPct": 89.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 144973582,
+              "importTonnes": 153178649,
               "exportTonnes": 0
             },
             {
@@ -1481,7 +1490,7 @@
               "alignmentPct": 86,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 123657678,
+              "importTonnes": 131206202,
               "exportTonnes": 0
             },
             {
@@ -1499,7 +1508,7 @@
               "alignmentPct": 91.3,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 77202167,
+              "importTonnes": 75393121,
               "exportTonnes": 0
             },
             {
@@ -1508,7 +1517,7 @@
               "alignmentPct": 89.1,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 69360907,
+              "importTonnes": 67615031,
               "exportTonnes": 0
             }
           ]
@@ -1516,12 +1525,12 @@
         "palladium": {
           "label": "Palladium",
           "latest": {
-            "month": "2026-09",
+            "month": "2026-10",
             "imports": {
-              "aligned": 150991829,
-              "neutral": 51236445,
+              "aligned": 84778525,
+              "neutral": 40798468,
               "low": 0,
-              "unknown": 0
+              "unknown": 5104
             },
             "exports": {
               "aligned": 0,
@@ -1529,31 +1538,11 @@
               "low": 0,
               "unknown": 0
             },
-            "production": 86669260,
-            "alignedShare": 52.3,
+            "production": 53820899,
+            "alignedShare": 47.3,
             "domesticShare": 30
           },
           "monthly": [
-            {
-              "month": "2024-10",
-              "production": 29318923,
-              "imports": {
-                "aligned": 32857718,
-                "neutral": 35553103,
-                "low": 0,
-                "unknown": 0
-              },
-              "exports": {
-                "aligned": 0,
-                "neutral": 0,
-                "low": 0,
-                "unknown": 0
-              },
-              "totalImports": 68410821,
-              "totalExports": 0,
-              "alignedShare": 33.6,
-              "domesticShare": 30
-            },
             {
               "month": "2024-11",
               "production": 82571903,
@@ -2013,6 +2002,26 @@
               "totalExports": 0,
               "alignedShare": 52.3,
               "domesticShare": 30
+            },
+            {
+              "month": "2026-10",
+              "production": 53820899,
+              "imports": {
+                "aligned": 84778525,
+                "neutral": 40798468,
+                "low": 0,
+                "unknown": 5104
+              },
+              "exports": {
+                "aligned": 0,
+                "neutral": 0,
+                "low": 0,
+                "unknown": 0
+              },
+              "totalImports": 125582097,
+              "totalExports": 0,
+              "alignedShare": 47.3,
+              "domesticShare": 30
             }
           ],
           "byPartner": [
@@ -2022,7 +2031,7 @@
               "alignmentPct": 56,
               "bucket": "neutral",
               "classifySource": "voeten",
-              "importTonnes": 952356367,
+              "importTonnes": 957954545,
               "exportTonnes": 0
             },
             {
@@ -2031,16 +2040,7 @@
               "alignmentPct": 84.3,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 519917415,
-              "exportTonnes": 0
-            },
-            {
-              "iso3": "ITA",
-              "country": "Italy",
-              "alignmentPct": 92.8,
-              "bucket": "aligned",
-              "classifySource": "voeten",
-              "importTonnes": 273504150,
+              "importTonnes": 561548071,
               "exportTonnes": 0
             },
             {
@@ -2049,7 +2049,16 @@
               "alignmentPct": 89.1,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 271596928,
+              "importTonnes": 279284083,
+              "exportTonnes": 0
+            },
+            {
+              "iso3": "ITA",
+              "country": "Italy",
+              "alignmentPct": 92.8,
+              "bucket": "aligned",
+              "classifySource": "voeten",
+              "importTonnes": 273309167,
               "exportTonnes": 0
             },
             {
@@ -2058,7 +2067,7 @@
               "alignmentPct": 91.6,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 260887604,
+              "importTonnes": 261626654,
               "exportTonnes": 0
             },
             {
@@ -2085,7 +2094,7 @@
               "alignmentPct": 89.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 72769742,
+              "importTonnes": 78907418,
               "exportTonnes": 0
             },
             {
@@ -2094,7 +2103,7 @@
               "alignmentPct": 81.5,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 69424482,
+              "importTonnes": 69290588,
               "exportTonnes": 0
             },
             {
@@ -2103,7 +2112,7 @@
               "alignmentPct": 92.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 58039366,
+              "importTonnes": 54457864,
               "exportTonnes": 0
             },
             {
@@ -2129,12 +2138,12 @@
         "rhodium": {
           "label": "Rhodium",
           "latest": {
-            "month": "2026-09",
+            "month": "2026-10",
             "imports": {
-              "aligned": 23734269,
-              "neutral": 62699588,
+              "aligned": 24114527,
+              "neutral": 63565566,
               "low": 0,
-              "unknown": 0
+              "unknown": 861111
             },
             "exports": {
               "aligned": 0,
@@ -2142,31 +2151,11 @@
               "low": 0,
               "unknown": 0
             },
-            "production": 37043082,
-            "alignedShare": 19.2,
+            "production": 37946230,
+            "alignedShare": 19.1,
             "domesticShare": 30
           },
           "monthly": [
-            {
-              "month": "2024-10",
-              "production": 18184805,
-              "imports": {
-                "aligned": 17961934,
-                "neutral": 24327142,
-                "low": 32503,
-                "unknown": 109633
-              },
-              "exports": {
-                "aligned": 0,
-                "neutral": 0,
-                "low": 0,
-                "unknown": 0
-              },
-              "totalImports": 42431212,
-              "totalExports": 0,
-              "alignedShare": 29.6,
-              "domesticShare": 30
-            },
             {
               "month": "2024-11",
               "production": 11272498,
@@ -2626,6 +2615,26 @@
               "totalExports": 0,
               "alignedShare": 19.2,
               "domesticShare": 30
+            },
+            {
+              "month": "2026-10",
+              "production": 37946230,
+              "imports": {
+                "aligned": 24114527,
+                "neutral": 63565566,
+                "low": 0,
+                "unknown": 861111
+              },
+              "exports": {
+                "aligned": 0,
+                "neutral": 0,
+                "low": 0,
+                "unknown": 0
+              },
+              "totalImports": 88541204,
+              "totalExports": 0,
+              "alignedShare": 19.1,
+              "domesticShare": 30
             }
           ],
           "byPartner": [
@@ -2635,7 +2644,7 @@
               "alignmentPct": 56,
               "bucket": "neutral",
               "classifySource": "voeten",
-              "importTonnes": 972049652,
+              "importTonnes": 1010657557,
               "exportTonnes": 0
             },
             {
@@ -2644,7 +2653,7 @@
               "alignmentPct": 91.6,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 241027267,
+              "importTonnes": 238296398,
               "exportTonnes": 0
             },
             {
@@ -2653,7 +2662,7 @@
               "alignmentPct": 92.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 175158376,
+              "importTonnes": 184671844,
               "exportTonnes": 0
             },
             {
@@ -2662,7 +2671,7 @@
               "alignmentPct": 92.8,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 116755934,
+              "importTonnes": 116712926,
               "exportTonnes": 0
             },
             {
@@ -2680,7 +2689,7 @@
               "alignmentPct": 89.1,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 25363545,
+              "importTonnes": 25283551,
               "exportTonnes": 0
             },
             {
@@ -2689,7 +2698,7 @@
               "alignmentPct": 86,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 11829346,
+              "importTonnes": 11229530,
               "exportTonnes": 0
             },
             {
@@ -2698,7 +2707,16 @@
               "alignmentPct": 81.5,
               "bucket": "aligned",
               "classifySource": "voeten",
-              "importTonnes": 9620963,
+              "importTonnes": 9713775,
+              "exportTonnes": 0
+            },
+            {
+              "iso3": "GBR",
+              "country": null,
+              "alignmentPct": null,
+              "bucket": "unknown",
+              "classifySource": "unknown",
+              "importTonnes": 3111463,
               "exportTonnes": 0
             },
             {
@@ -2711,21 +2729,12 @@
               "exportTonnes": 0
             },
             {
-              "iso3": "GBR",
-              "country": null,
-              "alignmentPct": null,
-              "bucket": "unknown",
-              "classifySource": "unknown",
-              "importTonnes": 2359985,
-              "exportTonnes": 0
-            },
-            {
               "iso3": "THA",
               "country": "Thailand",
               "alignmentPct": 60.2,
               "bucket": "neutral",
               "classifySource": "voeten",
-              "importTonnes": 1055397,
+              "importTonnes": 1045871,
               "exportTonnes": 0
             },
             {

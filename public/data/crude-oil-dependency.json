@@ -3,7 +3,7 @@
   "id": "crude-oil-dependency",
   "pillar": "state",
   "topic": "sovereignCapability",
-  "generated": "2026-11-18",
+  "generated": "2026-12-18",
   "sources": [
     {
       "id": "hmrc-bulk-2709",
@@ -29,11 +29,11 @@
   ],
   "snapshot": {
     "title": "Crude oil",
-    "month": "2026-09",
-    "production": 1211432878,
+    "month": "2026-10",
+    "production": 1098363811,
     "imports": {
-      "aligned": 1815289670,
-      "neutral": 434514246,
+      "aligned": 1603487984,
+      "neutral": 436330522,
       "low": 0,
       "unknown": 0
     },
@@ -43,9 +43,9 @@
       "low": 0,
       "unknown": 0
     },
-    "alignedShare": 52.4,
+    "alignedShare": 51.1,
     "domesticShare": 35,
-    "partnersTracked": 22,
+    "partnersTracked": 23,
     "windowMonths": 24,
     "metric": "value",
     "unit": "£ / month"
@@ -57,26 +57,6 @@
       "unit": "£ / month",
       "description": "Monthly UK crude oil imports (HS 2709) by alignment, plus an estimated UKCS production component derived from a 35% self-sufficiency ratio.",
       "data": [
-        {
-          "month": "2024-10",
-          "production": 1035631160,
-          "imports": {
-            "aligned": 1511669994,
-            "neutral": 411645017,
-            "low": 0,
-            "unknown": 0
-          },
-          "exports": {
-            "aligned": 0,
-            "neutral": 0,
-            "low": 0,
-            "unknown": 0
-          },
-          "totalImports": 1923315011,
-          "totalExports": 0,
-          "alignedShare": 51.1,
-          "domesticShare": 35
-        },
         {
           "month": "2024-11",
           "production": 1069884094,
@@ -536,6 +516,26 @@
           "totalExports": 0,
           "alignedShare": 52.4,
           "domesticShare": 35
+        },
+        {
+          "month": "2026-10",
+          "production": 1098363811,
+          "imports": {
+            "aligned": 1603487984,
+            "neutral": 436330522,
+            "low": 0,
+            "unknown": 0
+          },
+          "exports": {
+            "aligned": 0,
+            "neutral": 0,
+            "low": 0,
+            "unknown": 0
+          },
+          "totalImports": 2039818506,
+          "totalExports": 0,
+          "alignedShare": 51.1,
+          "domesticShare": 35
         }
       ]
     },
@@ -551,7 +551,7 @@
           "alignmentPct": 89.1,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 17026651355,
+          "importTonnes": 17175199238,
           "exportTonnes": 0
         },
         {
@@ -560,7 +560,7 @@
           "alignmentPct": 81.5,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 12549189305,
+          "importTonnes": 12533804182,
           "exportTonnes": 0
         },
         {
@@ -569,16 +569,7 @@
           "alignmentPct": 55.5,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 3389366636,
-          "exportTonnes": 0
-        },
-        {
-          "iso3": "CAN",
-          "country": "Canada",
-          "alignmentPct": 86.9,
-          "bucket": "aligned",
-          "classifySource": "voeten",
-          "importTonnes": 2030607525,
+          "importTonnes": 3492770816,
           "exportTonnes": 0
         },
         {
@@ -587,7 +578,16 @@
           "alignmentPct": 50.8,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 1973821221,
+          "importTonnes": 2039912217,
+          "exportTonnes": 0
+        },
+        {
+          "iso3": "CAN",
+          "country": "Canada",
+          "alignmentPct": 86.9,
+          "bucket": "aligned",
+          "classifySource": "voeten",
+          "importTonnes": 1991246387,
           "exportTonnes": 0
         },
         {
@@ -596,7 +596,7 @@
           "alignmentPct": 63.8,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 1773426414,
+          "importTonnes": 1747630545,
           "exportTonnes": 0
         },
         {
@@ -605,7 +605,7 @@
           "alignmentPct": 55.3,
           "bucket": "neutral",
           "classifySource": "voeten",
-          "importTonnes": 1362925629,
+          "importTonnes": 1275616779,
           "exportTonnes": 0
         },
         {
@@ -636,15 +636,6 @@
           "exportTonnes": 0
         },
         {
-          "iso3": "ARE",
-          "country": "United Arab Emirates",
-          "alignmentPct": 56.3,
-          "bucket": "neutral",
-          "classifySource": "voeten",
-          "importTonnes": 216365528,
-          "exportTonnes": 0
-        },
-        {
           "iso3": "BRA",
           "country": "Brazil",
           "alignmentPct": 62.6,
@@ -660,6 +651,15 @@
           "bucket": "neutral",
           "classifySource": "voeten",
           "importTonnes": 188826939,
+          "exportTonnes": 0
+        },
+        {
+          "iso3": "ARE",
+          "country": "United Arab Emirates",
+          "alignmentPct": 56.3,
+          "bucket": "neutral",
+          "classifySource": "voeten",
+          "importTonnes": 122504351,
           "exportTonnes": 0
         },
         {
@@ -690,6 +690,15 @@
           "exportTonnes": 0
         },
         {
+          "iso3": "TUN",
+          "country": "Tunisia",
+          "alignmentPct": 59,
+          "bucket": "neutral",
+          "classifySource": "voeten",
+          "importTonnes": 62156225,
+          "exportTonnes": 0
+        },
+        {
           "iso3": "LBR",
           "country": "Liberia",
           "alignmentPct": 79.6,
@@ -704,7 +713,7 @@
           "alignmentPct": 92.2,
           "bucket": "aligned",
           "classifySource": "voeten",
-          "importTonnes": 23160498,
+          "importTonnes": 21176866,
           "exportTonnes": 0
         },
         {
