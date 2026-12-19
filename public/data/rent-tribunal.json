@@ -3,29 +3,29 @@
   "id": "rent-tribunal",
   "pillar": "foundations",
   "topic": "housing",
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "sources": [
     {
       "id": "gov-uk-rpt-decisions",
       "name": "GOV.UK Residential property tribunal decisions",
       "url": "https://www.gov.uk/residential-property-tribunal-decisions?tribunal_decision_category=rents&tribunal_decision_sub_category%5B%5D=rents---market-rent-assured-shorthold-tenancy",
       "publisher": "HM Courts & Tribunals Service",
-      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4325 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
+      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4324 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
     }
   ],
   "snapshot": {
-    "decisionsSinceRra": 1371,
+    "decisionsSinceRra": 1370,
     "decisionsSinceRraFrom": "May 2026",
     "decisionsPrevYear": 569,
     "decisionsPrevYearFrom": "May 2025 to April 2026",
     "medianProposedPct": 13.3,
     "medianDeterminedPct": 7.5,
-    "belowProposedPct": 65.1,
+    "belowProposedPct": 65.2,
     "classifiedPct": 87.7,
     "latestMonth": "2026-11",
     "provisionalFrom": "2026-08",
     "medianWaitDaysPrevYear": 124,
-    "medianWaitDaysSinceRra": 89,
+    "medianWaitDaysSinceRra": 90,
     "waitDatedPct": 81.9,
     "publishedWithin60Pct": 40.9,
     "publishedWithin180Pct": 77.1,
@@ -322,7 +322,7 @@
         },
         {
           "month": "2026-08",
-          "decisions": 195,
+          "decisions": 194,
           "provisional": true
         },
         {
@@ -349,14 +349,14 @@
         {
           "key": "atProposed",
           "label": "Set at landlord's proposed rent",
-          "decisions": 282,
+          "decisions": 281,
           "pct": 23.4
         },
         {
           "key": "between",
           "label": "Between current and proposed rent",
           "decisions": 591,
-          "pct": 49.1
+          "pct": 49.2
         },
         {
           "key": "atCurrent",
@@ -607,14 +607,14 @@
         },
         {
           "month": "2026-08",
-          "classified": 176,
+          "classified": 175,
           "provisional": true,
-          "atProposed": 24.4,
-          "between": 50.6,
-          "atCurrent": 11.9,
+          "atProposed": 24,
+          "between": 50.9,
+          "atCurrent": 12,
           "belowCurrent": 3.4,
-          "aboveProposed": 2.8,
-          "noDetermination": 6.8
+          "aboveProposed": 2.9,
+          "noDetermination": 6.9
         },
         {
           "month": "2026-09",
@@ -817,9 +817,9 @@
         },
         {
           "month": "2026-08",
-          "decisions": 164,
-          "medianCurrent": 1192.5,
-          "medianProposedPct": 11.5,
+          "decisions": 163,
+          "medianCurrent": 1185,
+          "medianProposedPct": 11.6,
           "medianDeterminedPct": 6.7,
           "provisional": true
         },
@@ -943,10 +943,10 @@
         },
         {
           "quarter": "2026-Q3",
-          "decisions": 525,
-          "medianDays": 77,
+          "decisions": 524,
+          "medianDays": 78,
           "p25Days": 57,
-          "p75Days": 134,
+          "p75Days": 135,
           "provisional": true
         }
       ]
@@ -991,8 +991,8 @@
       "data": [
         {
           "region": "London",
-          "totalDecisions": 540,
-          "decisions": 384,
+          "totalDecisions": 539,
+          "decisions": 383,
           "medianCurrent": 1620,
           "medianProposedPct": 15,
           "medianDeterminedPct": 9.1
