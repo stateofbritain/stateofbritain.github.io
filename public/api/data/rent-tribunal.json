@@ -3,18 +3,18 @@
   "id": "rent-tribunal",
   "pillar": "foundations",
   "topic": "housing",
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "sources": [
     {
       "id": "gov-uk-rpt-decisions",
       "name": "GOV.UK Residential property tribunal decisions",
       "url": "https://www.gov.uk/residential-property-tribunal-decisions?tribunal_decision_category=rents&tribunal_decision_sub_category%5B%5D=rents---market-rent-assured-shorthold-tenancy",
       "publisher": "HM Courts & Tribunals Service",
-      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4324 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
+      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4325 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
     }
   ],
   "snapshot": {
-    "decisionsSinceRra": 1370,
+    "decisionsSinceRra": 1369,
     "decisionsSinceRraFrom": "May 2026",
     "decisionsPrevYear": 569,
     "decisionsPrevYearFrom": "May 2025 to April 2026",
@@ -332,7 +332,7 @@
         },
         {
           "month": "2026-10",
-          "decisions": 209,
+          "decisions": 208,
           "provisional": true
         },
         {
@@ -349,8 +349,8 @@
         {
           "key": "atProposed",
           "label": "Set at landlord's proposed rent",
-          "decisions": 281,
-          "pct": 23.4
+          "decisions": 280,
+          "pct": 23.3
         },
         {
           "key": "between",
@@ -629,10 +629,10 @@
         },
         {
           "month": "2026-10",
-          "classified": 183,
+          "classified": 182,
           "provisional": true,
-          "atProposed": 21.3,
-          "between": 46.4,
+          "atProposed": 20.9,
+          "between": 46.7,
           "atCurrent": 14.8,
           "belowCurrent": 6.6,
           "aboveProposed": 1.6,
@@ -833,10 +833,10 @@
         },
         {
           "month": "2026-10",
-          "decisions": 166,
+          "decisions": 165,
           "medianCurrent": 1150,
-          "medianProposedPct": 13.5,
-          "medianDeterminedPct": 7.2,
+          "medianProposedPct": 13.6,
+          "medianDeterminedPct": 7.3,
           "provisional": true
         },
         {
@@ -1023,11 +1023,11 @@
         },
         {
           "region": "Northern",
-          "totalDecisions": 313,
-          "decisions": 267,
+          "totalDecisions": 312,
+          "decisions": 266,
           "medianCurrent": 800,
-          "medianProposedPct": 13.6,
-          "medianDeterminedPct": 8.6
+          "medianProposedPct": 13.7,
+          "medianDeterminedPct": 8.7
         }
       ]
     }

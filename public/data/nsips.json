@@ -3,7 +3,7 @@
   "id": "nsips",
   "pillar": "state",
   "topic": "construction",
-  "generated": "2026-12-07",
+  "generated": "2026-12-21",
   "sources": [
     {
       "id": "pins-register",
@@ -21,24 +21,24 @@
     }
   ],
   "snapshot": {
-    "total": 292,
-    "withGps": 292,
+    "total": 291,
+    "withGps": 291,
     "withDelivery": 78,
     "byCategory": {
       "industrial": 3,
       "energy": 207,
-      "transport": 70,
+      "transport": 69,
       "water": 9,
       "waste": 3
     },
     "byStage": {
-      "Acceptance": 2,
-      "Recommendation": 5,
-      "Pre-application": 71,
+      "Acceptance": 1,
+      "Decision": 8,
+      "Pre-application": 69,
       "Post-decision": 187,
-      "Withdrawn": 10,
-      "Decision": 7,
-      "Pre-examination": 4,
+      "Withdrawn": 12,
+      "Recommendation": 3,
+      "Pre-examination": 5,
       "Examination": 6
     },
     "byDeliveryStatus": {
@@ -61,7 +61,7 @@
       "sourceId": "pins-register",
       "timeField": "ref",
       "unit": "projects",
-      "description": "292 NSIPs (Nationally Significant Infrastructure Projects) on the PINS register, categorised by reference prefix.",
+      "description": "291 NSIPs (Nationally Significant Infrastructure Projects) on the PINS register, categorised by reference prefix.",
       "data": [
         {
           "ref": "BC0310001",
@@ -83,7 +83,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0,
+          "yearsInSystem": 0.1,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/BC0310001"
         },
         {
@@ -97,16 +97,16 @@
           "location": "On land to the south of East Midlands Airport and south-west of M1 Junction 23A",
           "lat": 52.821468621601035,
           "lon": -1.3167102254596375,
-          "stage": "Recommendation",
+          "stage": "Decision",
           "description": "Extension of Freeport, the second phase of East Midlands Gateway, for further commercial/business development",
           "dateOfApplication": "2025-10-15",
           "dateApplicationAccepted": "2025-11-12",
           "dateExaminationStarted": "2026-03-10",
           "dateExaminationClosed": "2026-09-10",
-          "dateOfRecommendation": null,
+          "dateOfRecommendation": "2026-12-10",
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 1.1,
+          "yearsInSystem": 1.2,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/BC0410001"
         },
         {
@@ -236,7 +236,7 @@
           "dateOfRecommendation": "2019-07-23",
           "dateOfDecision": null,
           "dateWithdrawn": "2021-01-27",
-          "yearsInSystem": 8.5,
+          "yearsInSystem": 8.6,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010007"
         },
         {
@@ -3692,7 +3692,7 @@
           "location": "Land at Connah's Quay Power Station, Kelsterton Road, Deeside, CH5 4BP",
           "lat": 53.23623794222415,
           "lon": -3.0948851962990376,
-          "stage": "Decision",
+          "stage": "Withdrawn",
           "description": "A low-carbon combined cycle gas turbine electricity generating station of up to 1,380 megawatts net electrical output with post-combustion carbon capture; natural gas, cooling water and electricity connections; carbon dioxide connection to the HyNet CO2 Pipeline Project; above ground installations; utilities; construction laydown areas; access; and other associated and ancillary development.",
           "dateOfApplication": "2025-08-05",
           "dateApplicationAccepted": "2025-08-28",
@@ -3700,8 +3700,8 @@
           "dateExaminationClosed": "2026-06-09",
           "dateOfRecommendation": "2026-09-09",
           "dateOfDecision": null,
-          "dateWithdrawn": null,
-          "yearsInSystem": 1.3,
+          "dateWithdrawn": "2026-12-03",
+          "yearsInSystem": 1.4,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010166"
         },
         {
@@ -3724,7 +3724,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 1.2,
+          "yearsInSystem": 1.3,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010168",
           "delivery": {
             "status": "Planning Application Submitted",
@@ -3762,7 +3762,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0.7,
+          "yearsInSystem": 0.8,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010169",
           "delivery": {
             "status": "Planning Application Submitted",
@@ -4045,7 +4045,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0.8,
+          "yearsInSystem": 0.9,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110012",
           "delivery": {
             "status": "Planning Application Submitted",
@@ -4312,7 +4312,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0.2,
+          "yearsInSystem": 0.3,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0110025"
         },
         {
@@ -5232,7 +5232,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0.1,
+          "yearsInSystem": 0.2,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN020034"
         },
         {
@@ -5913,7 +5913,7 @@
           "location": "Linear route extending from Drax (North Yorkshire) to Easington (East Riding of Yorkshire).",
           "lat": 53.66005903235882,
           "lon": -0.45635001135629816,
-          "stage": "Pre-application",
+          "stage": "Withdrawn",
           "description": "The Humber Carbon Capture Pipeline project comprises an onshore underground CO2 pipeline and associated above ground infrastructure to transport captured carbon dioxide from emitters in the Humber region (to be selected by UK Government as part of the Carbon Capture Usage and Storage Cluster Sequencing process) from Drax (in North Yorkshire) to Easington on the coast (within East Riding of Yorkshire) to connect with a secure offshore storage in the North Sea (with the offshore storage and associated transportation pipeline subject to separate consent).",
           "dateOfApplication": null,
           "dateApplicationAccepted": null,
@@ -5921,7 +5921,7 @@
           "dateExaminationClosed": null,
           "dateOfRecommendation": null,
           "dateOfDecision": null,
-          "dateWithdrawn": null,
+          "dateWithdrawn": "2026-12-18",
           "yearsInSystem": null,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710003"
         },
@@ -5936,7 +5936,7 @@
           "location": "The project is to be located on Seal Sands, within the administrative boundary of Stockton Borough Council and Redcar and Cleveland Borough Council. The proposed hydrogen distribution pipeline will link from the Hydrogen Production Facility to Cowpen Bewley to the west (approximately 7km in length) and Wilton to the east (approximately 10km in length). The total length of the three customer spur pipelines is around 2.6km.",
           "lat": 54.616394271462624,
           "lon": -1.1960015727615059,
-          "stage": "Pre-application",
+          "stage": "Withdrawn",
           "description": "H2NorthEast is a carbon capture and storage enabled blue hydrogen production facility of up to 1,065 MW thermal capacity. It aims to support cost-effective industrial decarbonisation across north-east England and the UK net zero ambition, create new jobs, safeguard existing jobs and attract private investment and growth back to Teesside.\r\n\r\nThe proposed development comprises of a Hydrogen Production Facility (HPF), carbon dioxide capture and compression facilities and export connection, hydrogen distribution trunk pipelines, air separation unit or oxygen supply pipeline, electricity grid connection, water supply and treatment, wastewater treatment and disposal, wastewater and effluent pipelines, and other associated infrastructure.\r\n\r\nPhase 1 of the project will provide 355MW blue hydrogen to local industrial customers, with Phase 2 increasing the capacity to over 1GW. New hydrogen distribution trunk pipelines will connect the site to local industrial customers to support decarbonisation of their operations. The CO2 generated and captured by the H2NorthEast facility will be exported via a connection to the Northern Endurance Partnership CO2 gathering, compression and transportation pipeline infrastructure for permanent storage underground in the Southern North Sea.",
           "dateOfApplication": null,
           "dateApplicationAccepted": null,
@@ -5944,7 +5944,7 @@
           "dateExaminationClosed": null,
           "dateOfRecommendation": null,
           "dateOfDecision": null,
-          "dateWithdrawn": null,
+          "dateWithdrawn": "2026-12-16",
           "yearsInSystem": null,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN0710005"
         },
@@ -7329,29 +7329,6 @@
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR030008"
         },
         {
-          "ref": "TR0310002",
-          "name": "Solent Gateway 2",
-          "applicant": "Associated British Ports",
-          "appType": "TR03 - Harbour Facilities",
-          "category": "transport",
-          "subtype": "Harbour",
-          "region": "South East",
-          "location": "ABP is proposing to locate the Project on the northern part of its landholding that is known as the Port of Southampton’s Strategic Land Reserve (SLR), located on the western side of the tidal River Test to the south of the existing port facility at Marchwood, which is located within New Forest District.",
-          "lat": 50.88197245005235,
-          "lon": -1.4188198563542709,
-          "stage": "Withdrawn",
-          "description": "The Proposed Development that will be the subject of an application for Development Consent is subject to scheme evolution and consultation in the usual manner but is currently envisaged, in summary, to comprise:\r\n\r\n- A new marine facility consisting of a two-berth jetty for the handling of\r\nautomotive roll on- roll off (Ro-Ro) cargo and dredged pocket to enable vessels\r\nto be suitably accommodated;\r\n- Landside terminal space;\r\n- A new terminal access road from the new facility to the A326 and possible\r\nmodifications to the existing rail facilities at SGL;\r\n- Environmental enhancements, including new habitat, habitat enhancement and\r\nlandscape improvements (on and off-site); and\r\n- New and improved public recreation provision and improved public access\r\nbetween the settlements of Hythe and Marchwood.",
-          "dateOfApplication": null,
-          "dateApplicationAccepted": null,
-          "dateExaminationStarted": null,
-          "dateExaminationClosed": null,
-          "dateOfRecommendation": null,
-          "dateOfDecision": null,
-          "dateWithdrawn": "2026-10-15",
-          "yearsInSystem": null,
-          "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR0310002"
-        },
-        {
           "ref": "TR040001",
           "name": "North Doncaster Rail Chord (near Shaftholme)",
           "applicant": "Network Rail",
@@ -7661,7 +7638,7 @@
           "location": "20km southwest of Nottingham, next to East Midlands Airport",
           "lat": 52.84043171832617,
           "lon": -1.3004235757996594,
-          "stage": "Recommendation",
+          "stage": "Decision",
           "description": "A material change order to the East Midlands Gateway Rail Freight Interchange and Highway Order 2016 (EMG1 DCO) for consent for additional warehousing at EMG1 (known as Plot 16) together with works to increase the permitted height of the cranes at the rail-freight terminal, and improvements to the public transport interchange and site management building.",
           "dateOfApplication": "2025-10-16",
           "dateApplicationAccepted": "2025-11-12",
@@ -7670,7 +7647,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": "2025-09-23",
-          "yearsInSystem": 1.1,
+          "yearsInSystem": 1.2,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/TR0510002"
         },
         {
@@ -7693,7 +7670,7 @@
           "dateOfRecommendation": null,
           "dateOfDecision": null,
           "dateWithdrawn": null,
-          "yearsInSystem": 0.5,
+          "yearsInSystem": 0.6,
           "projectUrl": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/WA010002"
         },
         {
@@ -7753,10 +7730,10 @@
           "location": "The site for the proposed new reservoir is south west of Abingdon in Oxfordshire. The site is bounded by the A34 to the east, the Great Western Main Line railway (London to Bristol) to the south, the A338 to the west, and the River Ock to the north.",
           "lat": 51.639467757705745,
           "lon": -1.3496276449436573,
-          "stage": "Acceptance",
+          "stage": "Pre-examination",
           "description": "Reservoir exceeding 30 million cubic metres of water storage, together with associated development required for the construction and operation of the project including, but not limited to, water transfer tunnel/pipelines; water inlet and outlet structures; pumping stations; watercourse diversions; new access roads; temporary railways sidings for material handling; parking, wildlife and environmental areas; leisure and recreation and education facilities.",
           "dateOfApplication": "2026-11-19",
-          "dateApplicationAccepted": null,
+          "dateApplicationAccepted": "2026-12-17",
           "dateExaminationStarted": null,
           "dateExaminationClosed": null,
           "dateOfRecommendation": null,
