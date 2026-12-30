@@ -3,14 +3,14 @@
   "id": "rent-tribunal",
   "pillar": "foundations",
   "topic": "housing",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "sources": [
     {
       "id": "gov-uk-rpt-decisions",
       "name": "GOV.UK Residential property tribunal decisions",
       "url": "https://www.gov.uk/residential-property-tribunal-decisions?tribunal_decision_category=rents&tribunal_decision_sub_category%5B%5D=rents---market-rent-assured-shorthold-tenancy",
       "publisher": "HM Courts & Tribunals Service",
-      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4355 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
+      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4352 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
     }
   ],
   "snapshot": {
@@ -27,8 +27,8 @@
     "medianWaitDaysPrevYear": 124,
     "medianWaitDaysSinceRra": 90,
     "waitDatedPct": 81.9,
-    "publishedWithin60Pct": 40.9,
-    "publishedWithin180Pct": 77.1,
+    "publishedWithin60Pct": 40.8,
+    "publishedWithin180Pct": 77,
     "publicationCohortFrom": "2024-12",
     "publicationCohortTo": "2025-11"
   },
@@ -102,7 +102,7 @@
         },
         {
           "month": "2022-12",
-          "decisions": 25,
+          "decisions": 24,
           "provisional": false
         },
         {
@@ -237,7 +237,7 @@
         },
         {
           "month": "2025-03",
-          "decisions": 50,
+          "decisions": 49,
           "provisional": false
         },
         {
@@ -895,10 +895,10 @@
         },
         {
           "quarter": "2025-Q1",
-          "decisions": 59,
+          "decisions": 58,
           "medianDays": 109,
           "p25Days": 71,
-          "p75Days": 172,
+          "p75Days": 171,
           "provisional": false
         },
         {
@@ -957,23 +957,23 @@
       "data": [
         {
           "days": 30,
-          "pct": 17.5
+          "pct": 17.3
         },
         {
           "days": 60,
-          "pct": 40.9
+          "pct": 40.8
         },
         {
           "days": 90,
-          "pct": 58.4
+          "pct": 58.3
         },
         {
           "days": 120,
-          "pct": 71.1
+          "pct": 71
         },
         {
           "days": 180,
-          "pct": 77.1
+          "pct": 77
         },
         {
           "days": 270,
