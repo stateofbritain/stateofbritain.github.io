@@ -3,34 +3,34 @@
   "id": "rent-tribunal",
   "pillar": "foundations",
   "topic": "housing",
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "sources": [
     {
       "id": "gov-uk-rpt-decisions",
       "name": "GOV.UK Residential property tribunal decisions",
       "url": "https://www.gov.uk/residential-property-tribunal-decisions?tribunal_decision_category=rents&tribunal_decision_sub_category%5B%5D=rents---market-rent-assured-shorthold-tenancy",
       "publisher": "HM Courts & Tribunals Service",
-      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4352 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
+      "note": "Market rent decisions (First-tier Tribunal, Property Chamber), England. 4385 published decisions. Rents parsed from decision text; see scripts/fetch-rent-tribunal.js."
     }
   ],
   "snapshot": {
-    "decisionsSinceRra": 1369,
+    "decisionsSinceRra": 1487,
     "decisionsSinceRraFrom": "May 2026",
-    "decisionsPrevYear": 569,
+    "decisionsPrevYear": 570,
     "decisionsPrevYearFrom": "May 2025 to April 2026",
     "medianProposedPct": 13.3,
     "medianDeterminedPct": 7.5,
-    "belowProposedPct": 65.1,
-    "classifiedPct": 87.7,
-    "latestMonth": "2026-11",
-    "provisionalFrom": "2026-08",
+    "belowProposedPct": 65.6,
+    "classifiedPct": 88.1,
+    "latestMonth": "2026-12",
+    "provisionalFrom": "2026-09",
     "medianWaitDaysPrevYear": 124,
-    "medianWaitDaysSinceRra": 90,
-    "waitDatedPct": 81.9,
-    "publishedWithin60Pct": 40.8,
-    "publishedWithin180Pct": 77,
-    "publicationCohortFrom": "2024-12",
-    "publicationCohortTo": "2025-11"
+    "medianWaitDaysSinceRra": 92,
+    "waitDatedPct": 82,
+    "publishedWithin60Pct": 39.9,
+    "publishedWithin180Pct": 77.8,
+    "publicationCohortFrom": "2025-01",
+    "publicationCohortTo": "2025-12"
   },
   "series": {
     "monthly": {
@@ -297,7 +297,7 @@
         },
         {
           "month": "2026-03",
-          "decisions": 56,
+          "decisions": 57,
           "provisional": false
         },
         {
@@ -307,7 +307,7 @@
         },
         {
           "month": "2026-05",
-          "decisions": 118,
+          "decisions": 119,
           "provisional": false
         },
         {
@@ -317,13 +317,13 @@
         },
         {
           "month": "2026-07",
-          "decisions": 200,
+          "decisions": 202,
           "provisional": false
         },
         {
           "month": "2026-08",
           "decisions": 194,
-          "provisional": true
+          "provisional": false
         },
         {
           "month": "2026-09",
@@ -337,7 +337,12 @@
         },
         {
           "month": "2026-11",
-          "decisions": 258,
+          "decisions": 259,
+          "provisional": true
+        },
+        {
+          "month": "2026-12",
+          "decisions": 114,
           "provisional": true
         }
       ]
@@ -349,38 +354,38 @@
         {
           "key": "atProposed",
           "label": "Set at landlord's proposed rent",
-          "decisions": 281,
-          "pct": 23.4
+          "decisions": 310,
+          "pct": 23.7
         },
         {
           "key": "between",
           "label": "Between current and proposed rent",
-          "decisions": 590,
-          "pct": 49.1
+          "decisions": 650,
+          "pct": 49.6
         },
         {
           "key": "atCurrent",
           "label": "Kept at current rent",
-          "decisions": 127,
-          "pct": 10.6
+          "decisions": 138,
+          "pct": 10.5
         },
         {
           "key": "belowCurrent",
           "label": "Set below current rent",
-          "decisions": 65,
-          "pct": 5.4
+          "decisions": 72,
+          "pct": 5.5
         },
         {
           "key": "aboveProposed",
           "label": "Market rent assessed above proposal",
           "decisions": 47,
-          "pct": 3.9
+          "pct": 3.6
         },
         {
           "key": "noDetermination",
           "label": "No rent determined",
-          "decisions": 91,
-          "pct": 7.6
+          "decisions": 93,
+          "pct": 7.1
         }
       ]
     },
@@ -552,13 +557,13 @@
         },
         {
           "month": "2026-03",
-          "classified": 43,
+          "classified": 44,
           "provisional": false,
-          "atProposed": 11.6,
-          "between": 65.1,
-          "atCurrent": 11.6,
-          "belowCurrent": 4.7,
-          "aboveProposed": 7,
+          "atProposed": 13.6,
+          "between": 63.6,
+          "atCurrent": 11.4,
+          "belowCurrent": 4.5,
+          "aboveProposed": 6.8,
           "noDetermination": 0
         },
         {
@@ -574,14 +579,14 @@
         },
         {
           "month": "2026-05",
-          "classified": 98,
+          "classified": 99,
           "provisional": false,
-          "atProposed": 20.4,
-          "between": 60.2,
+          "atProposed": 21.2,
+          "between": 59.6,
           "atCurrent": 6.1,
           "belowCurrent": 5.1,
           "aboveProposed": 5.1,
-          "noDetermination": 3.1
+          "noDetermination": 3
         },
         {
           "month": "2026-06",
@@ -596,19 +601,19 @@
         },
         {
           "month": "2026-07",
-          "classified": 182,
+          "classified": 184,
           "provisional": false,
-          "atProposed": 22.5,
+          "atProposed": 22.8,
           "between": 47.8,
-          "atCurrent": 10.4,
+          "atCurrent": 10.3,
           "belowCurrent": 3.3,
           "aboveProposed": 4.9,
-          "noDetermination": 11
+          "noDetermination": 10.9
         },
         {
           "month": "2026-08",
           "classified": 175,
-          "provisional": true,
+          "provisional": false,
           "atProposed": 24,
           "between": 50.9,
           "atCurrent": 12,
@@ -640,14 +645,25 @@
         },
         {
           "month": "2026-11",
-          "classified": 220,
+          "classified": 221,
           "provisional": true,
-          "atProposed": 22.3,
-          "between": 48.6,
-          "atCurrent": 10.5,
+          "atProposed": 22.2,
+          "between": 48.9,
+          "atCurrent": 10.4,
           "belowCurrent": 8.6,
           "aboveProposed": 3.2,
           "noDetermination": 6.8
+        },
+        {
+          "month": "2026-12",
+          "classified": 105,
+          "provisional": true,
+          "atProposed": 25.7,
+          "between": 55.2,
+          "atCurrent": 10.5,
+          "belowCurrent": 6.7,
+          "aboveProposed": 0,
+          "noDetermination": 1.9
         }
       ]
     },
@@ -777,10 +793,10 @@
         },
         {
           "month": "2026-03",
-          "decisions": 43,
+          "decisions": 44,
           "medianCurrent": 1100,
           "medianProposedPct": 9.4,
-          "medianDeterminedPct": 6.5,
+          "medianDeterminedPct": 6.9,
           "provisional": false
         },
         {
@@ -793,9 +809,9 @@
         },
         {
           "month": "2026-05",
-          "decisions": 95,
-          "medianCurrent": 1025,
-          "medianProposedPct": 15.8,
+          "decisions": 96,
+          "medianCurrent": 1037.5,
+          "medianProposedPct": 15.9,
           "medianDeterminedPct": 8.6,
           "provisional": false
         },
@@ -809,7 +825,7 @@
         },
         {
           "month": "2026-07",
-          "decisions": 162,
+          "decisions": 164,
           "medianCurrent": 1100,
           "medianProposedPct": 13.6,
           "medianDeterminedPct": 7.6,
@@ -821,7 +837,7 @@
           "medianCurrent": 1185,
           "medianProposedPct": 11.6,
           "medianDeterminedPct": 6.7,
-          "provisional": true
+          "provisional": false
         },
         {
           "month": "2026-09",
@@ -841,10 +857,18 @@
         },
         {
           "month": "2026-11",
-          "decisions": 205,
+          "decisions": 206,
           "medianCurrent": 1300,
-          "medianProposedPct": 12.6,
-          "medianDeterminedPct": 6.5,
+          "medianProposedPct": 12.8,
+          "medianDeterminedPct": 6.6,
+          "provisional": true
+        },
+        {
+          "month": "2026-12",
+          "decisions": 103,
+          "medianCurrent": 1250,
+          "medianProposedPct": 15.6,
+          "medianDeterminedPct": 6.7,
           "provisional": true
         }
       ]
@@ -927,7 +951,7 @@
         },
         {
           "quarter": "2026-Q1",
-          "decisions": 86,
+          "decisions": 87,
           "medianDays": 134,
           "p25Days": 76,
           "p75Days": 188,
@@ -935,7 +959,7 @@
         },
         {
           "quarter": "2026-Q2",
-          "decisions": 274,
+          "decisions": 275,
           "medianDays": 89,
           "p25Days": 68,
           "p75Days": 151,
@@ -943,10 +967,18 @@
         },
         {
           "quarter": "2026-Q3",
-          "decisions": 524,
+          "decisions": 526,
           "medianDays": 78,
           "p25Days": 57,
           "p75Days": 135,
+          "provisional": true
+        },
+        {
+          "quarter": "2026-Q4",
+          "decisions": 453,
+          "medianDays": 104,
+          "p25Days": 87,
+          "p75Days": 142,
           "provisional": true
         }
       ]
@@ -957,31 +989,31 @@
       "data": [
         {
           "days": 30,
-          "pct": 17.3
+          "pct": 17
         },
         {
           "days": 60,
-          "pct": 40.8
+          "pct": 39.9
         },
         {
           "days": 90,
-          "pct": 58.3
+          "pct": 59.1
         },
         {
           "days": 120,
-          "pct": 71
+          "pct": 71.7
         },
         {
           "days": 180,
-          "pct": 77
+          "pct": 77.8
         },
         {
           "days": 270,
-          "pct": 84.6
+          "pct": 85.5
         },
         {
           "days": 365,
-          "pct": 92.6
+          "pct": 92.9
         }
       ]
     },
@@ -991,43 +1023,43 @@
       "data": [
         {
           "region": "London",
-          "totalDecisions": 539,
-          "decisions": 383,
-          "medianCurrent": 1600,
+          "totalDecisions": 599,
+          "decisions": 435,
+          "medianCurrent": 1630,
           "medianProposedPct": 15,
-          "medianDeterminedPct": 9.1
+          "medianDeterminedPct": 9
         },
         {
           "region": "Southern",
-          "totalDecisions": 187,
-          "decisions": 163,
+          "totalDecisions": 203,
+          "decisions": 177,
           "medianCurrent": 1050,
-          "medianProposedPct": 10.8,
+          "medianProposedPct": 11.5,
           "medianDeterminedPct": 5.3
         },
         {
           "region": "Eastern",
-          "totalDecisions": 152,
-          "decisions": 134,
-          "medianCurrent": 1256.625,
-          "medianProposedPct": 9.3,
+          "totalDecisions": 159,
+          "decisions": 141,
+          "medianCurrent": 1250,
+          "medianProposedPct": 9.7,
           "medianDeterminedPct": 4.8
         },
         {
           "region": "Midlands",
-          "totalDecisions": 179,
-          "decisions": 164,
+          "totalDecisions": 194,
+          "decisions": 179,
           "medianCurrent": 800,
-          "medianProposedPct": 14.4,
-          "medianDeterminedPct": 7.4
+          "medianProposedPct": 14.7,
+          "medianDeterminedPct": 7.6
         },
         {
           "region": "Northern",
-          "totalDecisions": 312,
-          "decisions": 266,
+          "totalDecisions": 332,
+          "decisions": 285,
           "medianCurrent": 800,
-          "medianProposedPct": 13.7,
-          "medianDeterminedPct": 8.7
+          "medianProposedPct": 13.8,
+          "medianDeterminedPct": 8.6
         }
       ]
     }
